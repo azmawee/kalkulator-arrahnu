@@ -1,0 +1,14 @@
+# OS junk
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Repo ni SHOWCASE SAHAJA (README + screenshots).
+# Jangan masukkan source code kalkulator — ia proprietary & private.
