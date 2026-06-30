@@ -69,22 +69,39 @@ Mod berkaitan (overlap, reset, tebus sebahagian) akan keluar automatik bila data
 
 ## Screenshots
 
-> Letak gambar screenshot dalam folder `screenshots/`. Contoh rujukan di bawah — namakan fail ikut kegunaan.
-
 <p align="center">
-  <img src="screenshots/kalkulator-utama.png" alt="Kalkulator Ar-Rahnu SSJ — paparan utama kiraan surat emas" width="720">
+  <img src="screenshots/ssj-01.png" alt="Kalkulator Ar-Rahnu SSJ — panel rujukan harga emas: goldbar, dinar, koin, pendant & jewelry" width="680">
+  <br><sub>Rujukan harga emas — goldbar, dinar, koin, pendant & jewelry</sub>
 </p>
 
 <p align="center">
-  <img src="screenshots/mod-overlap-hoverlap.png" alt="Mod Overlap dan Hoverlap Kalkulator SSJ — banding surat lama dan baru" width="720">
+  <img src="screenshots/ssj-02.png" alt="Kalkulator Ar-Rahnu SSJ — jadual pembayaran surat: kadar keuntungan, harga jualan & konsep Tawarruq" width="680">
+  <br><sub>Jadual pembayaran surat — kadar, keuntungan & harga jualan (konsep Tawarruq)</sub>
 </p>
 
 <p align="center">
-  <img src="screenshots/tebus-sebahagian.png" alt="Mod Tebus Sebahagian Kalkulator SSJ — tebus emas sedikit demi sedikit" width="720">
+  <img src="screenshots/ssj-03.png" alt="Kalkulator Surat Ar-Rahnu SSJ — paparan utama kiraan surat emas" width="680">
+  <br><sub>Paparan utama — kiraan surat Ar-Rahnu</sub>
 </p>
 
 <p align="center">
-  <img src="screenshots/reset-surat.png" alt="Mod Reset Surat Kalkulator SSJ — pilihan tambah tunai atau tambah gram" width="720">
+  <img src="screenshots/ssj-04.png" alt="Kalkulator Ar-Rahnu SSJ — mod kiraan tambahan untuk urus surat" width="680">
+  <br><sub>Mod kiraan tambahan</sub>
+</p>
+
+<p align="center">
+  <img src="screenshots/ssj-05.png" alt="Kalkulator Ar-Rahnu SSJ — paparan detail kiraan surat emas" width="680">
+  <br><sub>Paparan detail kiraan surat</sub>
+</p>
+
+<p align="center">
+  <img src="screenshots/ssj-07.png" alt="Kalkulator Surat Ar-Rahnu SSJ — paparan kalkulator responsif & mudah baca" width="680">
+  <br><sub>Paparan kalkulator — responsif & mudah baca</sub>
+</p>
+
+<p align="center">
+  <img src="screenshots/ssj-08.png" alt="Kalkulator Ar-Rahnu SSJ — paparan kalkulator tema gelap & emas" width="680">
+  <br><sub>Paparan kalkulator — tema gelap & emas</sub>
 </p>
 
 ## Mod Kalkulator SSJ (ringkas)
