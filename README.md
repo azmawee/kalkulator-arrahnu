@@ -118,7 +118,7 @@ Kalkulator SSJ adalah alat bantu kira matematik untuk Ar-Rahnu. SSJ **bukan nasi
 
 ## Hak cipta
 
-© 2026 **Tengku Azmawee** ([facebook.com/azmawee](https://facebook.com/azmawee)). Hak cipta terpelihara.
+© 2026 **Tengku Azmawee** ([facebook.com/maui512gbram](https://facebook.com/maui512gbram)). Hak cipta terpelihara.
 
 "Kalkulator SSJ", "Suratmu Suratku Jua", "Pak Jali" dan logo adalah tanda dagangan / karya asli yang dilindungi. Source code kalkulator adalah proprietary. Repo ni untuk showcase & dokumentasi sahaja.
 
